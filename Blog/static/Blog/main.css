@@ -1,16 +1,28 @@
+/* ------------------------------
+   GLOBAL STYLES
+------------------------------ */
+
 body {
-  background: #fafafa;
+  background: linear-gradient(135deg, #e9eef5, #d7e1eb);
+  background-attachment: fixed;
   color: #333333;
   margin-top: 5rem;
+  font-family: "Segoe UI", Arial, sans-serif;
 }
 
+/* Headings */
 h1, h2, h3, h4, h5, h6 {
-  color: #444444;
+  color: #2b2b2b;
+  font-weight: 600;
 }
 
 ul {
   margin: 0;
 }
+
+/* ------------------------------
+   NAVBAR STYLING
+------------------------------ */
 
 .bg-steel {
   background-color: #5f788a;
@@ -18,6 +30,7 @@ ul {
 
 .site-header .navbar-nav .nav-link {
   color: #cbd5db;
+  font-weight: 500;
 }
 
 .site-header .navbar-nav .nav-link:hover {
@@ -25,44 +38,65 @@ ul {
 }
 
 .site-header .navbar-nav .nav-link.active {
-  font-weight: 500;
+  font-weight: 600;
+  color: #ffffff;
 }
+
+/* ------------------------------
+   CONTENT SECTIONS (Cards)
+------------------------------ */
 
 .content-section {
   background: #ffffff;
-  padding: 10px 20px;
-  border: 1px solid #dddddd;
-  border-radius: 3px;
-  margin-bottom: 20px;
+  padding: 20px;
+  border: 1px solid #e1e5eb;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: 0.15s ease-in-out;
 }
 
+.content-section:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* ------------------------------
+   ARTICLE STYLES
+------------------------------ */
+
 .article-title {
-  color: #444444;
+  color: #1b3a57;
+  font-weight: 700;
 }
 
 a.article-title:hover {
-  color: #428bca;
+  color: #0d6efd;
   text-decoration: none;
 }
 
 .article-content {
   white-space: pre-line;
+  line-height: 1.6;
+  color: #444;
 }
 
 .article-img {
   height: 65px;
   width: 65px;
   margin-right: 16px;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .article-metadata {
-  padding-bottom: 1px;
-  margin-bottom: 4px;
-  border-bottom: 1px solid #e3e3e3
+  padding-bottom: 3px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #e3e3e3;
 }
 
 .article-metadata a:hover {
-  color: #333;
+  color: #0d6efd;
   text-decoration: none;
 }
 
@@ -72,13 +106,63 @@ a.article-title:hover {
   vertical-align: middle;
 }
 
+/* ------------------------------
+   ACCOUNT / PROFILE
+------------------------------ */
+
 .account-img {
   height: 125px;
   width: 125px;
   margin-right: 20px;
   margin-bottom: 16px;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .account-heading {
   font-size: 2.5rem;
+  font-weight: 700;
+}
+
+/* ------------------------------
+   GRID LAYOUT (Optional Modern Look)
+------------------------------ */
+
+.post-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+/* ------------------------------
+   PAGINATION
+------------------------------ */
+
+.pagination-container {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.btn-pagination {
+  padding: 8px 14px;
+  margin: 3px;
+  border-radius: 6px;
+  border: 1px solid #0d6efd;
+  color: #0d6efd;
+  background: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.15s ease;
+}
+
+.btn-pagination:hover {
+  background: #0d6efd;
+  color: white;
+}
+
+.btn-pagination.active {
+  background: #0d6efd;
+  color: #fff;
+  border-color: #0d6efd;
 }
